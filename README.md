@@ -58,3 +58,5 @@ The dataset contains general movie attributes including metadata, financial figu
 Install dependencies:
 ```bash
 pip install pandas numpy matplotlib seaborn jupyter
+
+> 📌 *Created by Siddhartha Rao Vastare Subramanya*
