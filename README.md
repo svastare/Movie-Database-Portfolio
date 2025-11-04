@@ -55,8 +55,4 @@ The dataset contains general movie attributes including metadata, financial figu
 | **Seaborn** | Statistical and correlation plots |
 | **Jupyter Notebook** | Interactive analysis environment |
 
-Install dependencies:
-```bash
-pip install pandas numpy matplotlib seaborn jupyter
-
 > 📌 *Created by Siddhartha Rao Vastare Subramanya*
